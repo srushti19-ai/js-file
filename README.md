@@ -1,2 +1,2 @@
 # js-file
-A code of JavaScript
+A code of JavaScript.
